@@ -1,0 +1,44 @@
+/* ANIMATIONS : discrètes et désactivées si l'utilisateur le demande */
+
+/* Éléments qui apparaissent au défilement (classe "visible" ajoutée par main.js) */
+.apparition {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity .6s ease, transform .6s ease;
+}
+
+.apparition.visible {
+  opacity: 1;
+  transform: none;
+}
+
+/* Slider : fondu à chaque changement de diapositive */
+.diapositive.active {
+  animation: fondu .7s ease;
+}
+
+@keyframes fondu {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+/* Respect des préférences d'accessibilité */
+@media (prefers-reduced-motion: reduce) {
+
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+
+  .apparition {
+    opacity: 1;
+    transform: none;
+  }
+}

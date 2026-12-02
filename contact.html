@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | ARCHITECH DIGITAL</title>
+  <meta name="description" content="Contactez ARCHITECH DIGITAL par téléphone, WhatsApp, email ou formulaire.">
+  <link rel="icon" href="assets/images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+  <a class="lien-evitement" href="#contenu">Aller au contenu</a>
+  <header class="entete">
+    <div class="conteneur entete-contenu">
+      <a class="logo" href="index.html" aria-label="ARCHITECH DIGITAL - Accueil"><img src="assets/images/logo.svg"
+          alt="ARCHITECH DIGITAL" width="190" height="44"></a>
+      <button class="bouton-menu" id="bouton-menu" aria-label="Ouvrir le menu" aria-controls="menu-principal"
+        aria-expanded="false"><span></span><span></span><span></span></button>
+      <nav aria-label="Navigation principale">
+        <ul class="menu" id="menu-principal">
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="about.html">À propos</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="formations.html">Formations</a></li>
+          <li><a href="portfolio.html">Réalisations</a></li>
+          <li><a href="contact.html" class="menu-bouton">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="contenu">
+    <section class="banniere">
+      <div class="conteneur">
+        <h1>Contactez-nous</h1>
+        <p>Écrivez-nous, nous vous répondons rapidement.</p>
+      </div>
+    </section>
+    <section class="section">
+      <div class="conteneur contact-grille">
+        <div class="apparition">
+          <h2>Nos coordonnées</h2>
+          <ul class="coordonnees">
+            <li>
+              <div><strong>Téléphone / WhatsApp</strong><a href="tel:+25765127428">+257 62985257</a></div>
+            </li>
+            <hr>
+            <li>
+              <div><strong>Email</strong><a href="mailto:contact@gmail.com">contact@gmail.com</a></div>
+            </li>
+            <hr>
+            <li>
+              <div><strong>Adresse</strong>Boulevard Patrice Lumumba, Excellence House, bureau 3.10</div>
+            </li>
+            <hr>
+            <li>
+              <div><strong>Site web</strong>www.architech.bi</div>
+            </li>
+            <hr>
+          </ul>
+          <a class="btn btn-rouge" href="#"
+            data-whatsapp="Bonjour ARCHITECH DIGITAL, je vous contacte depuis votre site.">Écrire sur WhatsApp</a>
+          <h3 style="margin-top:28px">Réseaux sociaux</h3>
+          <div class="reseaux"><a href="#" aria-label="Facebook">Facebook</a><a href="#"
+              aria-label="Instagram">Instagram</a><a href="#" aria-label="LinkedIn">LinkedIn</a></div>
+        </div>
+        <form class="formulaire apparition" id="formulaire-contact" novalidate>
+          <h2>Envoyer un message</h2>
+          <div class="champ">
+            <label for="nom">Nom complet</label>
+            <input type="text" id="nom" name="nom" autocomplete="name">
+            <span class="message-erreur" role="alert"></span>
+          </div>
+          <div class="champ">
+            <label for="telephone">Téléphone</label>
+            <input type="tel" id="telephone" name="telephone" autocomplete="tel">
+            <span class="message-erreur" role="alert"></span>
+          </div>
+          <div class="champ">
+            <label for="email">Email (facultatif)</label>
+            <input type="email" id="email" name="email" autocomplete="email">
+            <span class="message-erreur" role="alert"></span>
+          </div>
+          <div class="champ">
+            <label for="service">Service concerné</label>
+            <select id="service" name="service">
+              <option value="">Choisir un service</option>
+              <option value="Développement de sites web">Développement de sites web</option>
+              <option value="Développement de logiciels">Développement de logiciels</option>
+              <option value="Applications mobiles">Applications mobiles</option>
+              <option value="Marketing digital">Marketing digital</option>
+              <option value="Design graphique et impression">Design graphique et impression</option>
+              <option value="Réseau : installation et configuration">Réseau : installation et configuration</option>
+              <option value="Formation en programmation web">Formation en programmation web</option>
+              <option value="Formation en bureautique">Formation en bureautique</option>
+              <option value="Autre">Autre</option>
+            </select><span class="message-erreur" role="alert"></span></div>
+          <div class="champ"><label for="message">Message</label><textarea id="message" name="message"
+              rows="5"></textarea><span class="message-erreur" role="alert"></span></div>
+          <button type="submit" class="btn btn-rouge">Envoyer via WhatsApp</button>
+         
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer class="pied">
+    <div class="conteneur pied-grille">
+      <div>
+        <a class="logo" href="index.html"><img src="assets/images/logo.svg" alt="ARCHITECH DIGITAL" width="170"
+            height="40"></a>
+        <p>Your Partner in Digital Solution.</p>
+      </div>
+      <div>
+        <h3>Navigation</h3>
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="about.html">À propos</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="formations.html">Formations</a></li>
+          <li><a href="portfolio.html">Réalisations</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <ul>
+          <li>Tél. / WhatsApp : <a href="tel:+25765127428">+257 62985257</a></li>
+          <li>Email : <a href="mailto:contact@architech.com">contact@gmail.com</a></li>
+          <!--<li>Boulevard Patrice Lumumba, Excellence House, bureau 3.10</li>-->
+          <li>Web : www.contact.bi</li>
+        </ul>
+      </div>
+    </div>
+    <div class="pied-bas">© ARCHITECH DIGITAL. Tous droits réservés.</div>
+  </footer>
+  <button class="retour-haut" id="retour-haut" aria-label="Retour en haut de la page">↑</button>
+  <script src="js/main.js"></script>
+  <script src="js/navigation.js"></script>
+  <script src="js/contact.js"></script>
+</body>
+
+</html>

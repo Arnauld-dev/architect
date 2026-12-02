@@ -1,0 +1,78 @@
+/* RESPONSIVE : tablette (max 900px) puis smartphone (max 600px) */
+
+@media (max-width: 900px) {
+  .grille-3 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .deux-colonnes,
+  .contact-grille {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .pied-grille {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .section {
+    padding: 60px 0;
+  }
+
+  /* Menu mobile : le bouton apparaît, le menu devient un panneau */
+  .bouton-menu {
+    display: block;
+  }
+
+  .menu {
+    display: none;
+    position: absolute;
+    top: 72px;
+    left: 0;
+    right: 0;
+    background: #fff;
+    flex-direction: column;
+    align-items: stretch;
+    padding: 12px 4%;
+    border-bottom: 3px solid var(--rouge);
+    box-shadow: var(--ombre);
+  }
+
+  .menu.ouvert {
+    display: flex;
+  }
+
+  .menu a {
+    padding: 14px;
+  }
+
+  .menu a.actif {
+    box-shadow: inset 4px 0 0 var(--rouge);
+  }
+}
+
+@media (max-width: 600px) {
+
+  .grille-2,
+  .grille-3,
+  .pied-grille {
+    grid-template-columns: 1fr;
+  }
+
+  .diapositive {
+    min-height: 520px;
+    padding: 50px 0 70px;
+  }
+
+  .slider-fleche {
+    display: none;
+  }
+
+  .formulaire {
+    padding: 22px;
+  }
+
+  .banniere {
+    padding: 44px 0;
+  }
+}
